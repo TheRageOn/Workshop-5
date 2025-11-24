@@ -1,0 +1,14 @@
+C:\Users\nitro\OneDrive\Desktop\Application Development\Workshop\Task6\bin\Debug\net9.0\Task6.exe
+C:\Users\nitro\OneDrive\Desktop\Application Development\Workshop\Task6\bin\Debug\net9.0\Task6.deps.json
+C:\Users\nitro\OneDrive\Desktop\Application Development\Workshop\Task6\bin\Debug\net9.0\Task6.runtimeconfig.json
+C:\Users\nitro\OneDrive\Desktop\Application Development\Workshop\Task6\bin\Debug\net9.0\Task6.dll
+C:\Users\nitro\OneDrive\Desktop\Application Development\Workshop\Task6\bin\Debug\net9.0\Task6.pdb
+C:\Users\nitro\OneDrive\Desktop\Application Development\Workshop\Task6\obj\Debug\net9.0\Task6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nitro\OneDrive\Desktop\Application Development\Workshop\Task6\obj\Debug\net9.0\Task6.AssemblyInfoInputs.cache
+C:\Users\nitro\OneDrive\Desktop\Application Development\Workshop\Task6\obj\Debug\net9.0\Task6.AssemblyInfo.cs
+C:\Users\nitro\OneDrive\Desktop\Application Development\Workshop\Task6\obj\Debug\net9.0\Task6.csproj.CoreCompileInputs.cache
+C:\Users\nitro\OneDrive\Desktop\Application Development\Workshop\Task6\obj\Debug\net9.0\Task6.dll
+C:\Users\nitro\OneDrive\Desktop\Application Development\Workshop\Task6\obj\Debug\net9.0\refint\Task6.dll
+C:\Users\nitro\OneDrive\Desktop\Application Development\Workshop\Task6\obj\Debug\net9.0\Task6.pdb
+C:\Users\nitro\OneDrive\Desktop\Application Development\Workshop\Task6\obj\Debug\net9.0\Task6.genruntimeconfig.cache
+C:\Users\nitro\OneDrive\Desktop\Application Development\Workshop\Task6\obj\Debug\net9.0\ref\Task6.dll
